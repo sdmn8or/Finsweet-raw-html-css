@@ -1,0 +1,281 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+img{
+    vertical-align: auto;
+}
+/* nav bar start */
+.menu-bg{
+    background-color:  #1C1E53!important;
+    height: 92px !important;
+}
+.menu-bg ul li a{
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+    color: #BBBBCB !important;
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 32.04px !important;
+    margin-bottom: 30.05px !important;
+}
+.menu-bg ul.navbar-nav li.nav-item a.nav-link:hover {
+    color: white !important;
+}
+.menu-bg ul.navbar-nav li:nth-child(2) a {
+    color: white !important;
+}
+.menu-bg .navbar-nav {
+    align-items: center;
+}
+.menu-bg ul li:last-child {
+    display: flex;
+    align-items: center;
+}
+.menu-bg ul li:last-child a {
+    color: white !important;
+    background-color: transparent;
+    padding: 16px 48px !important;
+    line-height: 1 !important;
+    border: 2px solid #BBBBCB;
+    border-radius: 41px;
+    text-align: center;
+    display: inline-block;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+/* nav bar end */
+/* about us start */
+#aboutus{
+    margin-top: 152px;
+    height: 336px;
+    margin-bottom: 128px;
+}
+.about-us h4{
+    margin-top: 23px;
+    font-family: "Inter", serif;
+    font-size: 18px;
+}
+.about-us h1{
+    font-family: "Inter", serif;
+    font-size: 54px;
+    margin-bottom: 31px;
+}
+.about-us p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #282938;
+}
+/* about us end  */
+/* wwa start */
+#wwa{
+    height: 716px;
+    margin-bottom: 128px;
+}
+.wwa-text{
+    background-color: #F4F5F5;
+    height:376px;
+}
+.wwa-right{
+    margin-left: 80px;
+}
+.wwa-right h4{
+    margin-top: 80px;
+    font-family: "Inter", serif;
+    font-size: 16px;
+}
+.wwa-right h1{
+    margin-top: 4px;
+    font-family: "Inter", serif;
+    font-size: 38px;
+    margin-bottom: 16px;
+}
+.wwa-right p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-bottom: 80px;
+    width: 515px;
+}
+.wwa-left h1{
+    margin-top: 112px;
+    font-family: "Inter", serif;
+    font-size: 38px;
+    margin-bottom: 16px;
+}
+.wwa-left p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+}
+/* wwa end */
+/* process start */
+#process{
+    height: 268px;
+    margin-bottom: 128px;
+}
+.process-had h1{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    margin-left: 381px;
+}
+.pro-box{
+    margin-top: 48px;
+}
+.pro-box h3{
+    font-family: "Inter", serif;
+    font-size: 24px;
+    margin-top: 32px;
+}
+.pro-box p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 8px;
+}
+/* process end */
+/* our mission start */
+#om{
+    height: 1022px;
+    background-color: #EEF4FA;
+}
+.omupper-text h5{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 182px;
+}
+.omupper-text h1{
+    font-family: "Inter", serif;
+    font-size: 38px;
+    margin-top: 16px;
+}
+.omupper-text p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 16px;
+}
+.dui img{
+    margin-top: 128px;
+}
+.hfg img{
+    margin-top: 96px;
+}
+.omlower-text h5{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 149px;
+}
+.omlower-text h1{
+    font-family: "Inter", serif;
+    font-size: 38px;
+    margin-top: 16px;
+}
+.omlower-text p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 16px;
+}
+/* our mission end */
+/* benefits start */
+#benefits{
+    height: 624px;
+    margin-top: 128px;
+    margin-bottom: 128px;
+}
+.ben-had h1{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    font-weight: bold;
+    text-align: center;
+    width: 630px;
+    margin-left: 323px;
+}
+.ben-box{
+    height: 316px;
+    background-color: rgba(244, 246, 252, 1);
+    margin-top: 48px;
+}
+.ben-box img{
+    margin-top: 50px;
+    margin-left: 48px;
+}
+.ben-box h2{
+    font-family: "Inter", serif;
+    font-size: 24px;
+    margin-top: 26px;
+    margin-left: 47.97px;
+    margin-bottom: 12px;
+}
+.ben-box p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    width: 324.0791320800781px;
+    margin-left: 48.31px;
+}
+.vv img{
+    margin-top: 48px;
+}
+/* benefits end */
+/* footer satrt */
+#footer{
+    height: 397px;
+    background-color: #1C1E53;
+}
+.footer-1 .logo33{
+    margin-top: 104px;
+    margin-bottom: 23.59px;
+}
+.footer-1 p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #FFFFFF;
+    width: 399px;
+}
+.footer-1 .rr{
+    margin-top: 86px;
+}
+.footer-2 h1{
+    margin-top: 96px;
+    margin-bottom: 14px;
+    font-family: "Inter", serif;
+    font-size: 48px;
+    font-weight: bold;
+    color: white;
+}
+.footer-2 p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #F4F6FC;
+    width: 399px;
+}
+.footer-2 p{
+margin-top: 28px;
+}
+/* footer end */
+/*  f nav start */
+#f-nav{
+    height: 92px;
+}
+.f-nav-text h5{
+ font-family: "Inter", serif;
+font-size: 16px;
+margin-top: 32px;
+}
+.f-nav-menu ul {
+    display: flex;
+}
+.f-nav-menu a{
+    padding-left: 32px;
+    color: black;
+    font-family: "Inter", serif;
+    font-size: 16px;
+    line-height: 92px;
+}
+.f-nav-menu a:hover{
+    font-weight: bold;
+}
+/* f nav end */

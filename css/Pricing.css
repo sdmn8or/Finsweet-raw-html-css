@@ -1,0 +1,216 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+img{
+    vertical-align: auto;
+}
+/* nav bar start */
+.menu-bg{
+    background-color:  #1C1E53!important;
+    height: 92px !important;
+}
+.menu-bg ul li a{
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+    color: #BBBBCB !important;
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 32.04px !important;
+    margin-bottom: 30.05px !important;
+}
+.menu-bg ul.navbar-nav li.nav-item a.nav-link:hover {
+    color: white !important;
+}
+.menu-bg ul.navbar-nav li:nth-child(4) a {
+    color: white !important;
+}
+.menu-bg .navbar-nav {
+    align-items: center;
+}
+.menu-bg ul li:last-child {
+    display: flex;
+    align-items: center;
+}
+.menu-bg ul li:last-child a {
+    color: white !important;
+    background-color: transparent;
+    padding: 16px 48px !important;
+    line-height: 1 !important;
+    border: 2px solid #BBBBCB;
+    border-radius: 41px;
+    text-align: center;
+    display: inline-block;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+/* nav bar end */
+/* pricing start */
+.pri-had h1{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    margin-top: 128px;
+    text-align: center;
+}
+.pri-had p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 16px;
+    width: 562px;
+    margin-left: 360px;
+    margin-bottom: 64px;
+}
+.pri-box{
+    height: 745px;
+    background-color:#F4F6FC;
+    margin-bottom: 128px;
+    border-radius: 10px;
+}
+.pri-box h1{
+    font-family: "Inter", serif;
+    font-size: 36px;
+    font-weight: bold;
+    padding-top: 64px;
+    margin-left: 48px;
+}
+.pri-box h2{
+    font-family: "Inter", serif;
+    font-size: 24px;
+    margin-top: 20px;
+    margin-left: 48px;
+}
+.pri-box p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 8px;
+    margin-left: 48px;
+    width: 281px;
+}
+.pri-box img{
+    margin-top: 78px;
+    margin-left: 48px;
+    margin-bottom: 79px;
+}
+.pri-box a{
+    color: white;
+    background-color: rgba(40, 41, 56, 1);
+    padding: 16px 77.5px 16px 77.5px;
+    margin-left: 76px;
+    border-radius: 41px;
+    font-family: "Inter", serif;
+    font-size: 18px; 
+}
+.sdf{
+    background-color: #1C1E53;
+}
+.sdf h1{
+    color: #FFFFFF;
+}
+.sdf:hover{
+    border: 3px solid #0385ff;
+}
+.sdf h2{
+    color: #FFFFFF;
+}
+.sdf p{
+    color: #FFFFFF;
+}
+.sdf a{
+    background-color: #FCD980;
+    color: black;
+}
+.bbn:hover{
+    border: 3px solid #0385ff;
+}
+/* pricing end */
+/* faq start */
+#faq{
+    height: 562px;
+    margin-bottom: 128px;
+}
+.faq-text h1{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+.faq-text a{
+    font-family: "Inter", serif;
+    font-size: 18px;
+}
+.faq-box h1{
+    font-family: "Inter", serif;
+    font-size: 24px;
+}
+.faq-box p{
+    font-family: "Inter", serif;
+    font-size: 18px;
+}
+/* faq end */
+/* footer satrt */
+#footer{
+    height: 397px;
+    background-color: #1C1E53;
+}
+.footer-1 .logo33{
+    margin-top: 104px;
+    margin-bottom: 23.59px;
+}
+.footer-1 p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #FFFFFF;
+    width: 399px;
+}
+.footer-1 .rr{
+    margin-top: 86px;
+}
+.footer-2 h1{
+    margin-top: 96px;
+    margin-bottom: 14px;
+    font-family: "Inter", serif;
+    font-size: 48px;
+    font-weight: bold;
+    color: white;
+}
+.footer-2 p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #F4F6FC;
+    width: 399px;
+}
+.footer-2 p{
+margin-top: 28px;
+}
+/* footer end */
+/*  f nav start */
+#f-nav{
+    height: 92px;
+}
+.f-nav-text h5{
+ font-family: "Inter", serif;
+font-size: 16px;
+margin-top: 32px;
+}
+.f-nav-menu ul {
+    display: flex;
+}
+.f-nav-menu a{
+    padding-left: 32px;
+    color: black;
+    font-family: "Inter", serif;
+    font-size: 16px;
+    line-height: 92px;
+}
+.f-nav-menu a:hover{
+    font-weight: bold;
+}
+/* f nav end */

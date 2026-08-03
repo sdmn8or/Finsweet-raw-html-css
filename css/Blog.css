@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+img{
+    vertical-align: auto;
+}
+/* nav bar start */
+.menu-bg{
+    background-color:  #1C1E53!important;
+    height: 92px !important;
+}
+.menu-bg ul li a{
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+    color: #BBBBCB !important;
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 32.04px !important;
+    margin-bottom: 30.05px !important;
+}
+.menu-bg ul.navbar-nav li.nav-item a.nav-link:hover {
+    color: white !important;
+}
+.menu-bg ul.navbar-nav li:nth-child(6) a {
+    color: white !important;
+}
+.menu-bg .navbar-nav {
+    align-items: center;
+}
+.menu-bg ul li:last-child {
+    display: flex;
+    align-items: center;
+}
+.menu-bg ul li:last-child a {
+    color: white !important;
+    background-color: transparent;
+    padding: 16px 48px !important;
+    line-height: 1 !important;
+    border: 2px solid #BBBBCB;
+    border-radius: 41px;
+    text-align: center;
+    display: inline-block;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+/* nav bar end */
+/* case study start */
+#cstudy{
+    height: 857px;
+    margin-top: 128px;
+    margin-bottom: 128px;
+}
+.cs-had h1{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    margin-bottom: 16px;
+    text-align: center;
+    width: 949px;
+    margin-left: 166px;
+}
+.cs-had p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-bottom: 32px;
+    text-align: center;
+}
+.cs-low p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 48px;
+    margin-bottom: 16px;
+    text-align: center;
+    width: 831px;
+    margin-left: 225px;
+}
+.cs-low a{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-left: 596px;
+}
+/* case study end */
+/* our blog start */
+#blog{
+    height: 1362px;
+    margin-bottom: 128px;
+}
+.blog-had h1{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    font-weight: bold;
+    text-align: center;
+}
+.blog-box{
+    height: 593px;
+    margin-top: 64px;
+}
+.blog-box img{
+    margin-bottom: 32px;
+}
+.blog-box p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+}
+.blog-box h1{
+    font-family: "Inter", serif;
+    font-size: 24px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    width: 404px;
+}
+.blog-box a{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: black;
+    margin-top: 24px;
+}
+/* our blog end */
+/* footer satrt */
+#footer{
+    height: 397px;
+    background-color: #1C1E53;
+}
+.footer-1 .logo33{
+    margin-top: 104px;
+    margin-bottom: 23.59px;
+}
+.footer-1 p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #FFFFFF;
+    width: 399px;
+}
+.footer-1 .rr{
+    margin-top: 86px;
+}
+.footer-2 h1{
+    margin-top: 96px;
+    margin-bottom: 14px;
+    font-family: "Inter", serif;
+    font-size: 48px;
+    font-weight: bold;
+    color: white;
+}
+.footer-2 p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #F4F6FC;
+    width: 399px;
+}
+.footer-2 p{
+margin-top: 28px;
+}
+/* footer end */
+/*  f nav start */
+#f-nav{
+    height: 92px;
+}
+.f-nav-text h5{
+ font-family: "Inter", serif;
+font-size: 16px;
+margin-top: 32px;
+}
+.f-nav-menu ul {
+    display: flex;
+}
+.f-nav-menu a{
+    padding-left: 32px;
+    color: black;
+    font-family: "Inter", serif;
+    font-size: 16px;
+    line-height: 92px;
+}
+.f-nav-menu a:hover{
+    font-weight: bold;
+}
+/* f nav end */

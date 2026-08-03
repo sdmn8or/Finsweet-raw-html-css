@@ -1,0 +1,26 @@
+ font-family: "Inter", serif;
+
+
+img1
+
+ <div class="col-lg-4">
+              <div class="pri-box">
+                <h1>$299</h1>
+                <h2>Landing Page </h2>
+                <p>When you’re ready to go beyond prototyping in Figma, </p>
+                <img src="images/l1.png" alt="">
+                <a href="#">Get started</a>
+              </div>
+            </div>
+
+
+
+             <div class="col-lg-4">
+          <div class="blog-box">
+            <img src="images/photo-of-people-using-laptops-3182833.png" alt="">
+            <p>27 Jan 2021</p>
+            <h1>How one Webflow user grew his single person consultancy from $0-100K in 14 months</h1>
+            <p>See how pivoting to Webflow changed one person’s sales strategy and allowed him to attract</p>
+            <a href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>

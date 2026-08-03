@@ -1,0 +1,524 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+img{
+    vertical-align: auto;
+}
+body {
+    overflow-x: hidden;
+}
+
+/* nav bar start */
+.menu-bg{
+    background-color:  #1C1E53!important;
+    height: 92px !important;
+}
+.menu-bg ul li a{
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+    color: #BBBBCB !important;
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 32.04px !important;
+    margin-bottom: 30.05px !important;
+}
+.menu-bg ul.navbar-nav li.nav-item a.nav-link:hover {
+    color: white !important;
+}
+.menu-bg ul.navbar-nav li:first-child a {
+    color: white !important;
+}
+.menu-bg .navbar-nav {
+    align-items: center;
+}
+.menu-bg ul li:last-child {
+    display: flex;
+    align-items: center;
+}
+.menu-bg ul li:last-child a {
+    color: white !important;
+    background-color: transparent;
+    padding: 16px 48px !important;
+    line-height: 1 !important;
+    border: 2px solid #BBBBCB;
+    border-radius: 41px;
+    text-align: center;
+    display: inline-block;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+/* nav bar end */
+/* banner start */
+#banner{
+    background-color:  #1C1E53;
+    
+}
+.ban-text h1{
+    font-family: "Inter", serif;
+    font-size: 54px;
+    font-weight: bold;
+    color: white;
+    margin-top: 126px;
+}
+.ban-text p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color:#FFFFFF;
+    margin-top: 14px;
+    margin-bottom: 48px;
+}
+.ban-btn{
+    font-family: "Inter", serif;
+    font-size: 18px;
+}
+.ban-btn .dd{
+    color: black;
+    margin-right: 40px;
+    background-color: #FCD980;
+    padding: 16px 56px 16px 56px;
+    border-radius: 41px;
+}
+.ban-btn .mrbeast{
+    color: white;
+    font-size: 16px;
+}
+.prob{
+    margin-top: 149px;
+}
+
+
+/* banner end */
+/* work part start */
+#work{
+    height: 661px;
+    background-color: #F4F6FC;
+}
+.work-text{
+    margin-top: 128px;
+}
+.work-text h1{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    font-weight: bold;
+}
+.work-text p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 16px; 
+}
+.work-text a{
+    font-family: "Inter", serif;
+    font-size: 18px;
+    margin-top: 16px; 
+    color: #2405F2;
+}
+.work12{
+    margin-top: 128px;
+    height: 178px;
+    width: 328px;
+}
+.work34{
+    margin-top: 76px;
+}
+.work-box h2{
+    font-family: "Inter", serif;
+    font-size: 32px;
+    margin-top: 16px; 
+}
+.work-box p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 8px; 
+}
+/* work part end */
+/* View our projects start */
+.vop{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    margin-top: 128px;
+}
+.View-More{
+    text-align: end;
+    margin-top: 128px;
+}
+.View-More a{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #282938;
+}
+.img1 {
+   position: relative;
+}
+.gfg{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 638px;
+    width: 843px;
+    background-color: rgba(28, 30, 83, 0.42);
+    margin-top: 64px;
+    opacity: 0;
+    transition: 0.5s;
+}
+.img1:hover .gfg{
+    opacity: 1;
+}
+.img1 img{
+    width: 843px;
+    margin-top: 64px;
+    margin-bottom: 128px;
+}
+.gfg h2{
+    font-family: "Inter", serif;
+    font-size: 24px;
+    margin-top: 312px;
+    margin-left: 48px;
+    color: white;
+    width: 313px;
+    font-weight: bold;
+}
+.gfg p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 16px;
+    margin-left: 48px;
+    color: white;
+    width: 293px;
+}
+.img2 img{
+    width: 405px;
+    margin-top: 64px;
+}
+.img2{
+    position: relative;
+}
+.jjk{
+    position: absolute;
+    background-color: rgba(28, 30, 83, 0.42);
+    top: 0;
+    left: 0;
+    height: 255px;
+    width: 405px;
+    margin-top: 64px;
+    opacity: 0;
+    transition: 0.5s;
+}
+.img2:hover .jjk{
+    opacity: 1;
+}
+.jjk h2{
+    font-family: "Inter", serif;
+    font-size: 24px;
+    margin-top: 129px;
+    margin-left: 56px;
+    color: white;
+    width: 313px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.jjk a{
+    color: rgba(252, 217, 128, 1);
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-left:56px ;
+}
+/* gdiugigigfis */
+.img3 img{
+    width: 405px;
+    margin-top: 64px;
+}
+.img3{
+    position: relative;
+}
+.jjks{
+    position: absolute;
+    background-color: rgba(28, 30, 83, 0.42);
+    top: 0;
+    left: 0;
+    height: 284px;
+    width: 405px;
+    margin-top: 64px;
+    opacity: 0;
+    transition: 0.5s;
+}
+.img3:hover .jjks{
+    opacity: 1;
+}
+.jjks h2{
+    font-family: "Inter", serif;
+    font-size: 24px;
+    margin-top: 129px;
+    margin-left: 56px;
+    color: white;
+    width: 313px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.jjks a{
+    color: rgba(252, 217, 128, 1);
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-left:56px ;
+}
+/* View our projects end */
+/* Features start */
+#Features{
+    background-color:#F4F6FC ;
+    height: 1191px;
+}
+.fea-had{
+    text-align: center;
+    margin-top: 128px;
+}
+.fea-had h3{
+    font-family: "Inter", serif;
+    font-size: 16px;
+}
+.fea-had h1{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    font-weight: bold;
+    margin-top: 12px;
+    width: 630px;
+    margin: 0 auto;
+    margin-bottom: 23px;
+}
+.fea-box{
+    background-color: white;
+    height: 316px;
+    width: 405px;
+    margin-top: 24px;
+}
+.fea-box img{
+    padding-top: 58px;
+    padding-left: 48px;
+}
+.fea-box h6{
+    font-family: "Inter", serif;
+    font-size: 24px;
+    padding-left: 48px;
+    padding-top: 22.08px;
+    padding-bottom: 12px;
+    font-weight: bold;
+}
+.fea-box p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #282938;
+    padding-left: 48px;
+    width: 324.0791320800781px;
+    height: 112px;
+}
+/* Features end */
+/* woc start */
+#woc{
+    height: 506px;
+    background-color: #F4F6FC;
+}
+.woc-text h1{
+    margin-top: 130px;
+    font-family: "Inter", serif;
+    font-size: 38px;
+    font-weight: bold;
+}
+.woc-text p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #282938;
+    margin-top: 16px;
+}
+.woc-had h1{
+    margin-top: 130px;
+    font-family: "Inter", serif;
+    font-size: 38px;
+}
+.woc-had-img{
+    margin-top: 48PX;
+}
+/* woc end */
+/* faq start */
+#faq{
+    height: 537px;
+    margin-top: 128px;
+}
+.faq-text h1{
+    font-family: "Inter", serif;
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+.faq-text a{
+    font-family: "Inter", serif;
+    font-size: 18px;
+}
+.faq-css h1{
+    font-family: "Inter", serif;
+    font-size: 24px;
+}
+.faq-css p{
+    font-family: "Inter", serif;
+    font-size: 18px;
+}
+/* faq end */
+/* form start */
+#form{
+    height: 691px;
+    margin-bottom: 128px;
+}
+.gg{
+    background-color: #1C1E53;
+}
+.form-box h1{
+    color: white;
+    margin-top: 96px;
+    margin-left: 96px;
+    font-family: "Inter", serif;
+    font-size: 32px;
+}
+.form-box p{
+    color: white;
+    margin-left: 96px;
+    font-family: "Inter", serif;
+    font-size: 16px;
+    width: 432px;
+    margin-top: 16px;
+    margin-bottom: 40px;
+}
+.form-box input{
+width: 432px;
+height: 64px;
+border-radius: 8px;
+border: 1.5px solid #ffffff29;
+background-color: transparent;
+margin-left: 96px;
+}
+.ff{
+    margin-top: 16px;
+}
+.form-box button{
+background-color: #FCD980;
+border-radius: 41px;
+padding-top: 16px;
+padding-right: 150px;
+padding-bottom: 16px;
+padding-left: 150px;
+margin-top: 39px;
+margin-left: 96px;
+font-family: "Inter", serif;
+font-size: 18px;
+}
+.form-box a{
+    font-family: "Inter", serif;
+    font-size: 18px;
+    color: white;
+    margin-top: 28px;
+    margin-left: 190px;
+}
+/* form end */
+/* blog start */
+#blog{
+    height: 737px;
+    margin-bottom: 128px;
+}
+.blog-had h1{
+    font-family: "Inter", serif;
+    font-size: 48px;
+    font-weight: bold;
+}
+.blog-card{
+    margin-top: 64px;
+}
+.blog-card h4{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color:#282938;
+    margin-top: 40px;
+}
+.blog-card h2{
+    font-family: "Inter", serif;
+    font-size: 24px;
+    margin-top: 16px;
+    width: 405px;
+    height: 108px;
+}
+.blog-card p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 16px;
+    color: #282938;
+}
+.blog-card a{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    margin-top: 32px;
+    color: black;
+    font-weight: bold;
+}
+/* blog end */
+/* footer satrt */
+#footer{
+    height: 397px;
+    background-color: #1C1E53;
+}
+.footer-1 .logo33{
+    margin-top: 104px;
+    margin-bottom: 23.59px;
+}
+.footer-1 p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #FFFFFF;
+    width: 399px;
+}
+.footer-1 .rr{
+    margin-top: 86px;
+}
+.footer-2 h1{
+    margin-top: 96px;
+    margin-bottom: 14px;
+    font-family: "Inter", serif;
+    font-size: 48px;
+    font-weight: bold;
+    color: white;
+}
+.footer-2 p{
+    font-family: "Inter", serif;
+    font-size: 16px;
+    color: #F4F6FC;
+    width: 399px;
+}
+.footer-2 p{
+margin-top: 28px;
+}
+/* footer end */
+/*  f nav start */
+#f-nav{
+    height: 92px;
+}
+.f-nav-text h5{
+ font-family: "Inter", serif;
+font-size: 16px;
+margin-top: 32px;
+}
+.f-nav-menu ul {
+    display: flex;
+}
+.f-nav-menu a{
+    padding-left: 32px;
+    color: black;
+    font-family: "Inter", serif;
+    font-size: 16px;
+    line-height: 92px;
+}
+.f-nav-menu a:hover{
+    font-weight: bold;
+}
+/* f nav end */
